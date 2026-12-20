@@ -1,7 +1,7 @@
 # 🌌 FireGuard
 
 > **"Donde el fuego avanza, la información salva vidas."**  
-> Una plataforma web progresiva (PWA) de coordinación y alerta temprana para emergencias por incendios forestales, impulsada por datos satelitales en tiempo real de la NASA, análisis de riesgo climático y mensajería multicanal offline-first.
+> Una plataforma web progresiva (PWA) de coordinación y alerta temprana para emergencias por incendios forestales, impulsada por datos satelitales en tiempo real de la NASA, análisis de riesgo climático y alertas por WhatsApp con soporte offline-first.
 
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white)](https://vitejs.dev/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/es/docs/Web/JavaScript)
@@ -10,7 +10,7 @@
 
 https://github.com/user-attachments/assets/40bc6c7a-9dd2-44b4-8dfd-9c94ea0626b3
 
-Proyecto para **hack@latam** (15-17 mayo 2026). **Finalista** (top 3 / 1,240). Desarrollo individual por **nightstar73**.
+Proyecto para **hack@latam** (15-17 mayo 2026). **Finalista** (top 3 / 1,240). Desarrollo individual por **MatiAlevMe**.
 
 ---
 
@@ -36,9 +36,9 @@ Durante las temporadas críticas de incendios forestales en Chile y Latinoaméri
 *   **Registro de Personas Vulnerables:** Ubicación exacta, edad, necesidades especiales y contactos de emergencia para personas o adultos mayores en riesgo de quedar aislados.
 *   **Puntos de Ayuda Física:** Mapeo de ollas comunes, centros de acopio de víveres, albergues operativos y fuentes de agua crítica.
 
-### 4. 💬 Alerta Temprana SMS/WhatsApp (Zavu API)
-*   **Mensajería sin Internet:** Envío instantáneo de alertas de evacuación personalizadas y localizadas mediante redes telefónicas analógicas clásicas (SMS) y WhatsApp.
-*   Diseñado para llegar a los dispositivos más básicos de adultos mayores en zonas aisladas sin señal de datos.
+### 4. 💬 Alerta Temprana por WhatsApp (Zavu API)
+*   **Mensajería vía WhatsApp:** Envío de alertas de evacuación personalizadas y localizadas a través del canal WhatsApp de Zavu.
+*   Diseñado para llegar a los dispositivos de adultos mayores en zonas aisladas; SMS no está implementado (el código envía `channel: 'whatsapp'`).
 
 ### 5. 🛡️ Arquitectura Offline-First (Resiliencia PWA)
 *   Equipada con **Service Workers** robustos que pre-almacenan la interfaz y el motor de mapas localmente.
@@ -53,7 +53,7 @@ Durante las temporadas críticas de incendios forestales en Chile y Latinoaméri
 *   **Integraciones:**
     *   [NASA FIRMS API](https://firms.modaps.eosdis.nasa.gov/api/area/) (Datos Satelitales).
     *   [Open-Meteo API](https://open-meteo.com/) (Pronóstico y datos meteorológicos).
-    *   [Zavu Message API](https://api.zavu.dev/) (Motor multicanal de SMS y WhatsApp).
+    *   [Zavu Message API](https://api.zavu.dev/) (Canal WhatsApp).
 *   **Build System:** Vite.
 
 ---
@@ -67,8 +67,8 @@ Durante las temporadas críticas de incendios forestales en Chile y Latinoaméri
 
 ### 1. Clonar el Repositorio
 ```bash
-git clone https://github.com/MatiAlevMe/nightstar73.git
-cd nightstar73
+git clone https://github.com/MatiAlevMe/FireGuard.git
+cd FireGuard
 ```
 
 ### 2. Instalar Dependencias
@@ -111,6 +111,8 @@ FireGuard está diseñado para expandir su valor público en etapas posteriores.
 - 🎬 Demo: https://youtu.be/abEFfYC2CoM
 - 📊 Presentación: https://tundra-willow-810.faces.site/8q840644wptu
 - 🌐 hack@latam (2026): https://hack.indies.la/
+- 🏗️ Arquitectura: https://gitdiagram.com/matialevme/fireguard
+- 🔎 Índice de código: https://gitingest.com/matialevme/fireguard
 
 ---
 
